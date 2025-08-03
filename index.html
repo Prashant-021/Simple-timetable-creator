@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Timetable Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Timetable Builder</h1>
+        <button id="exportPdfBtn">Export as PDF</button>
+    </div>
+    <div class="container">
+        <div class="sidebar">
+            <h3>Add Subject</h3>
+            <form id="addSubjectForm">
+                <input type="text" id="subjectInput" placeholder="Subject" required />
+                <input type="text" id="teacherInput" placeholder="Teacher" required />
+                <button type="submit">Add</button>
+            </form>
+
+            <h3>Subjects</h3>
+            <div id="subjectList" class="subject-list">
+                <!-- Initially empty -->
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="info-section">
+                <button id="resetPeriodsBtn">Reset Period Titles</button>
+                <p class="info-text">* Double click on cell to delete the class</p>
+            </div>
+            <div class="timetable">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day / Period</th>
+                            <th>Period 1</th>
+                            <th>Period 2</th>
+                            <th>Period 3</th>
+                            <th>Period 4</th>
+                            <th>Period 5</th>
+                            <th>Period 6</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Monday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th>Tuesday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th>Wednesday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th>Thursday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th>Friday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th>Saturday</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

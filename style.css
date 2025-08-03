@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #fff;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header {
+    display: flex;
+    padding: 0 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.sidebar {
+    width: 150px;
+    padding: 10px;
+    background-color: #f2f2f2;
+}
+.main-content{
+    flex-grow: 1;
+}
+
+.subject-list {
+    max-height: 40vh;
+    overflow-y: scroll;
+}
+
+.subject {
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+    margin: 8px 0;
+    cursor: grab;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.subject:active {
+    cursor: grabbing;
+}
+
+
+.timetable table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.timetable th,
+.timetable td {
+    border: 1px solid #999;
+    padding: 5px;
+    text-align: center;
+    max-width: 150px;
+    width: 150px;
+    height: 50px;
+    background-color: white;
+}
+
+.timetable td {
+    background-color: #fff;
+}
+
+.timetable td.over {
+    background-color: #cceeff;
+}
+
+.timetable td {
+    position: relative;
+    font-weight: bold;
+}
+
+.timetable td .teacher {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #555;
+}
+
+#addSubjectForm {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+#addSubjectForm input {
+    padding: 5px;
+    font-size: 14px;
+}
+
+button {
+    padding: 8px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.timetable td.conflict {
+    background-color: #ffcccc !important;
+    border: 1px solid red;
+}
+
+#resetPeriodsBtn{
+    margin-bottom: 20px;
+}
+
+.info-text{
+    font-size: 12px;
+    color: red;
+    margin-top: 0px;
+    padding: 0;
+}
